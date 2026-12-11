@@ -1,0 +1,1323 @@
+﻿[CustomCards]
+	[
+		{
+			"name": "Petitie Paladin",
+			"rarity": "rare",
+			"mana_cost": "{W}",
+			"type": "Creature — Dog Paladin",
+			"collector_number": "10",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/0.png"
+			}
+		},
+		{
+			"name": "Tusk Shield",
+			"rarity": "rare",
+			"mana_cost": "{W}",
+			"type": "Instant",
+			"collector_number": "12",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/1.png"
+			}
+		},
+		{
+			"name": "Outwood Detainer",
+			"rarity": "rare",
+			"mana_cost": "{1}{W}",
+			"type": "Creature — Bird Warrior",
+			"collector_number": "9",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/2.png"
+			}
+		},
+		{
+			"name": "Cragside Wanderer",
+			"rarity": "rare",
+			"mana_cost": "{1}{W}",
+			"type": "Creature — Goat Scout",
+			"collector_number": "5",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/3.png"
+			}
+		},
+		{
+			"name": "Swift Stormcaller",
+			"rarity": "rare",
+			"mana_cost": "{R}",
+			"type": "Creature — Cat Sorcerer",
+			"collector_number": "53",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/4.png"
+			}
+		},
+		{
+			"name": "Rihner, Flawless Tactician",
+			"rarity": "rare",
+			"mana_cost": "{3}{W}{W}",
+			"type": "Legendary Creature — Zebra Knight",
+			"collector_number": "11",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/5.png"
+			}
+		},
+		{
+			"name": "Deft Demonstration",
+			"rarity": "rare",
+			"mana_cost": "{X}{1}{W}",
+			"type": "Sorcery",
+			"collector_number": "6",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/6.png"
+			}
+		},
+		{
+			"name": "Kurain, Inspired Master",
+			"rarity": "rare",
+			"mana_cost": "{1}{R}{W}",
+			"type": "Legendary Creature — Snake Warrior",
+			"collector_number": "71",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/7.png"
+			}
+		},
+		{
+			"name": "Consult the Bones",
+			"rarity": "rare",
+			"mana_cost": "{1}{W}",
+			"type": "Sorcery",
+			"collector_number": "4",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/8.png"
+			}
+		},
+		{
+			"name": "Zepa, Township Leader",
+			"rarity": "rare",
+			"mana_cost": "{3}{W}",
+			"type": "Legendary Creature — Rabbit Warrior",
+			"collector_number": "13",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/9.png"
+			}
+		},
+		{
+			"name": "Tactical Analysis",
+			"rarity": "rare",
+			"mana_cost": "{U}{U}",
+			"type": "Instant",
+			"collector_number": "26",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/10.png"
+			}
+		},
+		{
+			"name": "Endless Journey",
+			"rarity": "rare",
+			"mana_cost": "{U}",
+			"type": "Enchantment — Aura",
+			"collector_number": "17",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/11.png"
+			}
+		},
+		{
+			"name": "Cait, Travelling Tinkerer",
+			"rarity": "rare",
+			"mana_cost": "{2}{U}",
+			"type": "Legendary Creature — Fox Artificer",
+			"collector_number": "16",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/12.png"
+			}
+		},
+		{
+			"name": "Miu, Master of Water",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Legendary Creature — Crocodile Sorcerer",
+			"collector_number": "18",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/13.png"
+			}
+		},
+		{
+			"name": "Bravar, the Philosopher",
+			"rarity": "rare",
+			"mana_cost": "{2}{U}",
+			"type": "Legendary Creature — Owl Wizard",
+			"collector_number": "15",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/14.png"
+			}
+		},
+		{
+			"name": "Momo, Scheming Tactican",
+			"rarity": "rare",
+			"mana_cost": "{2}{U}",
+			"type": "Legendary Creature — Fox Rogue",
+			"collector_number": "19",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/15.png"
+			}
+		},
+		{
+			"name": "Soaring Seascout",
+			"rarity": "rare",
+			"mana_cost": "{U}",
+			"type": "Creature — Shark Scout",
+			"collector_number": "25",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/16.png"
+			}
+		},
+		{
+			"name": "River Dragon",
+			"rarity": "rare",
+			"mana_cost": "{4}{U}{U}",
+			"type": "Creature — Dragon",
+			"collector_number": "23",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/17.png"
+			}
+		},
+		{
+			"name": "Slinking Detective",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Cat Detective",
+			"collector_number": "24",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/18.png"
+			}
+		},
+		{
+			"name": "Disturbed Spellknife",
+			"rarity": "rare",
+			"mana_cost": "{2}{B}",
+			"type": "Creature — Cat Rogue Wizard",
+			"collector_number": "30",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/19.png"
+			}
+		},
+		{
+			"name": "Two, Blood Sculptor",
+			"rarity": "rare",
+			"mana_cost": "{1}{B}{B}",
+			"type": "Legendary Creature — Hyena Warrior",
+			"collector_number": "38",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/20.png"
+			}
+		},
+		{
+			"name": "Skraz, Hired Cutthroat",
+			"rarity": "rare",
+			"mana_cost": "{2}{B}",
+			"type": "Legendary Creature — Rat Assassin",
+			"collector_number": "35",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/21.png"
+			}
+		},
+		{
+			"name": "Brutal Cut",
+			"rarity": "rare",
+			"mana_cost": "{1}{B}{B}",
+			"type": "Sorcery",
+			"collector_number": "28",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/22.png"
+			}
+		},
+		{
+			"name": "Judah, Usurper King",
+			"rarity": "rare",
+			"mana_cost": "{3}{B}{B}{B}",
+			"type": "Legendary Creature — Wolf Noble",
+			"collector_number": "32",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/23.png"
+			}
+		},
+		{
+			"name": "Miskar, Dark Colt",
+			"rarity": "rare",
+			"mana_cost": "{3}{B}",
+			"type": "Legendary Creature — Horse Knight",
+			"collector_number": "33",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/24.png"
+			}
+		},
+		{
+			"name": "Spirited Séance",
+			"rarity": "rare",
+			"mana_cost": "{B}",
+			"type": "Sorcery",
+			"collector_number": "36",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/25.png"
+			}
+		},
+		{
+			"name": "Corpse Delver",
+			"rarity": "rare",
+			"mana_cost": "{1}{B}",
+			"type": "Creature — Fish Scout",
+			"collector_number": "29",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/26.png"
+			}
+		},
+		{
+			"name": "Backstreets Slink",
+			"rarity": "rare",
+			"mana_cost": "{B}",
+			"type": "Creature — Rat Rogue",
+			"collector_number": "27",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/27.png"
+			}
+		},
+		{
+			"name": "Tower Twister",
+			"rarity": "rare",
+			"mana_cost": "{B}",
+			"type": "Creature — Snake",
+			"collector_number": "37",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/28.png"
+			}
+		},
+		{
+			"name": "Alef, Wild Guide",
+			"rarity": "rare",
+			"mana_cost": "{R}{R}",
+			"type": "Legendary Creature — Cat Warrior",
+			"collector_number": "40",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/29.png"
+			}
+		},
+		{
+			"name": "Delaney, Girl on Fire",
+			"rarity": "rare",
+			"mana_cost": "{1}{R}{R}",
+			"type": "Legendary Creature — Dragon Sorcerer",
+			"collector_number": "43",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/30.png"
+			}
+		},
+		{
+			"name": "Artful Acrobatics",
+			"rarity": "rare",
+			"mana_cost": "{W}",
+			"type": "Instant",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/31.png"
+			}
+		},
+		{
+			"name": "Percival Stormcaller",
+			"rarity": "rare",
+			"mana_cost": "{1}{R}",
+			"type": "Legendary Creature — Elephant Sorcerer",
+			"collector_number": "50",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/32.png"
+			}
+		},
+		{
+			"name": "Fury of Souls",
+			"rarity": "rare",
+			"mana_cost": "{R}{R}",
+			"type": "Sorcery",
+			"collector_number": "45",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/33.png"
+			}
+		},
+		{
+			"name": "Ignited Arrow",
+			"rarity": "rare",
+			"mana_cost": "{R}",
+			"type": "Sorcery",
+			"collector_number": "46",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/34.png"
+			}
+		},
+		{
+			"name": "Explosion Expert",
+			"rarity": "rare",
+			"mana_cost": "{4}{R}",
+			"type": "Creature — Lizard Artificer",
+			"collector_number": "44",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/35.png"
+			}
+		},
+		{
+			"name": "Show of Skill",
+			"rarity": "rare",
+			"mana_cost": "{X}{R}",
+			"type": "Sorcery",
+			"collector_number": "52",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/36.png"
+			}
+		},
+		{
+			"name": "Bloodied Tracker",
+			"rarity": "rare",
+			"mana_cost": "{R}",
+			"type": "Creature — Rabbit Ranger",
+			"collector_number": "41",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/37.png"
+			}
+		},
+		{
+			"name": "Kerval, Fated Fire",
+			"rarity": "rare",
+			"mana_cost": "{X}{R}{R}{R}",
+			"type": "Legendary Creature — Minotaur Warrior",
+			"collector_number": "47",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/38.png"
+			}
+		},
+		{
+			"name": "Outwood Oracle",
+			"rarity": "rare",
+			"mana_cost": "{1}{R}",
+			"type": "Creature — Crocodile Sorcerer",
+			"collector_number": "49",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/39.png"
+			}
+		},
+		{
+			"name": "Cooperative Crooks",
+			"rarity": "rare",
+			"mana_cost": "{3}{R}",
+			"type": "Creature — Cat Rogue",
+			"collector_number": "42",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/40.png"
+			}
+		},
+		{
+			"name": "Grimwater Gator",
+			"rarity": "rare",
+			"mana_cost": "{3}{G}{G}",
+			"type": "Creature — Crocodile Scout",
+			"collector_number": "61",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/41.png"
+			}
+		},
+		{
+			"name": "Stis, Master of Earth",
+			"rarity": "rare",
+			"mana_cost": "{2}{G}",
+			"type": "Legendary Creature — Elk Druid",
+			"collector_number": "65",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/42.png"
+			}
+		},
+		{
+			"name": "Cloudpiercer Hydra",
+			"rarity": "rare",
+			"mana_cost": "{X}{X}{G}",
+			"type": "Creature — Hydra",
+			"collector_number": "56",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/43.png"
+			}
+		},
+		{
+			"name": "Grimwater Dissenter",
+			"rarity": "rare",
+			"mana_cost": "{3}{G}",
+			"type": "Creature — Crocodile Scout",
+			"collector_number": "60",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/44.png"
+			}
+		},
+		{
+			"name": "Wild Ferocity",
+			"rarity": "rare",
+			"mana_cost": "{1}{G}",
+			"type": "Sorcery",
+			"collector_number": "66",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/45.png"
+			}
+		},
+		{
+			"name": "Forest Guide",
+			"rarity": "rare",
+			"mana_cost": "{1}{G}",
+			"type": "Creature — Snake Scout Warrior",
+			"collector_number": "58",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/46.png"
+			}
+		},
+		{
+			"name": "Gemstone Excavator",
+			"rarity": "rare",
+			"mana_cost": "{2}{G}{G}",
+			"type": "Creature — Ox Artificer",
+			"collector_number": "59",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/47.png"
+			}
+		},
+		{
+			"name": "Allied Orchadist",
+			"rarity": "rare",
+			"mana_cost": "{1}{G}",
+			"type": "Creature — Snake Citizen",
+			"collector_number": "54",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/48.png"
+			}
+		},
+		{
+			"name": "Resolute Wayfarer",
+			"rarity": "rare",
+			"mana_cost": "{2}{G}",
+			"type": "Creature — Lizard",
+			"collector_number": "64",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/49.png"
+			}
+		},
+		{
+			"name": "Dance for the Future",
+			"rarity": "rare",
+			"mana_cost": "{1}{G}{G}",
+			"type": "Sorcery",
+			"collector_number": "57",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/50.png"
+			}
+		},
+		{
+			"name": "Budding Trailblazer",
+			"rarity": "rare",
+			"mana_cost": "{G}",
+			"type": "Creature — Lizard Scout",
+			"collector_number": "55",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/51.png"
+			}
+		},
+		{
+			"name": "The Misfit Party",
+			"rarity": "rare",
+			"mana_cost": "{2}{R}{G}",
+			"type": "Legendary Creature — Beast Hero",
+			"collector_number": "73",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/52.png"
+			}
+		},
+		{
+			"name": "Pagen, Unstable Alchemist",
+			"rarity": "rare",
+			"mana_cost": "{U}{R}",
+			"type": "Legendary Creature — Lizard Rogue Berserker",
+			"collector_number": "76",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/53.png"
+			}
+		},
+		{
+			"name": "Vara, Dockside Duelist",
+			"rarity": "rare",
+			"mana_cost": "{1}{B}{G}",
+			"type": "Legendary Creature — Crocodile Pirate",
+			"collector_number": "87",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/54.png"
+			}
+		},
+		{
+			"name": "Shia, Your Trusted Advisor",
+			"rarity": "rare",
+			"mana_cost": "{2}{W/B}{W/B}",
+			"type": "Legendary Creature — Cat Noble",
+			"collector_number": "90",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/55.png"
+			}
+		},
+		{
+			"name": "Uth the Undefeated",
+			"rarity": "rare",
+			"mana_cost": "{2}{R}{G}",
+			"type": "Legendary Creature — Seal Warrior",
+			"collector_number": "86",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/56.png"
+			}
+		},
+		{
+			"name": "Selert, Bane of Varia",
+			"rarity": "rare",
+			"mana_cost": "{1}{W}{B}",
+			"type": "Legendary Creature — Wolf Assassin",
+			"collector_number": "80",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/57.png"
+			}
+		},
+		{
+			"name": "Walcot, Your Right Hand",
+			"rarity": "rare",
+			"mana_cost": "{1}{W/U}{W/U}",
+			"type": "Legendary Creature — Rhino Wizard",
+			"collector_number": "91",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/58.png"
+			}
+		},
+		{
+			"name": "Piper, Clairvoyant Songstress",
+			"rarity": "rare",
+			"mana_cost": "{2}{W}{U}",
+			"type": "Legendary Creature — Bird Bard",
+			"collector_number": "78",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/59.png"
+			}
+		},
+		{
+			"name": "Groca, Waterwinder",
+			"rarity": "rare",
+			"mana_cost": "{1}{G}{U}",
+			"type": "Legendary Creature — Frog Wizard",
+			"collector_number": "69",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/60.png"
+			}
+		},
+		{
+			"name": "Sura, Earthshaper",
+			"rarity": "rare",
+			"mana_cost": "{2}{G}{U}",
+			"type": "Legendary Creature — Snake Sorcerer",
+			"collector_number": "81",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/61.png"
+			}
+		},
+		{
+			"name": "Rinara, Exotic Dealer",
+			"rarity": "rare",
+			"mana_cost": "{3}{G}{W}",
+			"type": "Legendary Creature — Fox",
+			"collector_number": "79",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/62.png"
+			}
+		},
+		{
+			"name": "Myrrh, Varia's Blade",
+			"rarity": "rare",
+			"mana_cost": "{4}{W}{W}",
+			"type": "Legendary Creature — Cat Warrior",
+			"collector_number": "8",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/63.png"
+			}
+		},
+		{
+			"name": "The Serpent Empress",
+			"rarity": "rare",
+			"mana_cost": "{2}{R}",
+			"type": "Legendary Creature — Snake Noble",
+			"collector_number": "51",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/64.png"
+			}
+		},
+		{
+			"name": "One, Rampant Packleader",
+			"rarity": "rare",
+			"mana_cost": "{1}{B}{R}",
+			"type": "Legendary Creature — Hyena Rogue",
+			"collector_number": "75",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/65.png"
+			}
+		},
+		{
+			"name": "Nal, Silent Blade",
+			"rarity": "rare",
+			"mana_cost": "{W}{U}{B}",
+			"type": "Legendary Creature — Rat Rogue",
+			"collector_number": "74",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/66.png"
+			}
+		},
+		{
+			"name": "Svea, the Uniter",
+			"rarity": "rare",
+			"mana_cost": "{G}{W}{U}",
+			"type": "Legendary Creature — Raccoon Knight",
+			"collector_number": "82",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/67.png"
+			}
+		},
+		{
+			"name": "Victor, at the Crossroads",
+			"rarity": "rare",
+			"mana_cost": "{B}{R}{G}",
+			"type": "Legendary Creature — Elk Scout",
+			"collector_number": "88",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/68.png"
+			}
+		},
+		{
+			"name": "Three, Aspiring Packleader",
+			"rarity": "rare",
+			"mana_cost": "{U}{B}{R}",
+			"type": "Legendary Creature — Hyena Warrior",
+			"collector_number": "84",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/69.png"
+			}
+		},
+		{
+			"name": "The Desert Storm",
+			"rarity": "rare",
+			"mana_cost": "{1}{R}{W}",
+			"type": "Legendary Creature — Snake Warrior",
+			"collector_number": "67",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/70.png"
+			}
+		},
+		{
+			"name": "The Indignant Vulture Gang",
+			"rarity": "rare",
+			"mana_cost": "{3}{B}{R}",
+			"type": "Legendary Creature — Bird Rogue",
+			"collector_number": "70",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/71.png"
+			}
+		},
+		{
+			"name": "Prismatic Archeologist",
+			"rarity": "rare",
+			"mana_cost": "{2}{G}",
+			"type": "Creature — Snake Artificer",
+			"collector_number": "63",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/72.png"
+			}
+		},
+		{
+			"name": "Terri, Eye of the Storm",
+			"rarity": "rare",
+			"mana_cost": "{3}{U}{R}",
+			"type": "Legendary Creature — Bird Wizard",
+			"collector_number": "83",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/73.png"
+			}
+		},
+		{
+			"name": "Wisened Elder",
+			"rarity": "rare",
+			"mana_cost": "{G}{W}",
+			"type": "Creature — Goat Scout",
+			"collector_number": "89",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/74.png"
+			}
+		},
+		{
+			"name": "Legends Aspect",
+			"rarity": "rare",
+			"mana_cost": "{2}{W}{W}",
+			"type": "Enchantment — Aura",
+			"collector_number": "7",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/75.png"
+			}
+		},
+		{
+			"name": "Mysterious Breakthrough",
+			"rarity": "rare",
+			"mana_cost": "{2}{U}",
+			"type": "Sorcery",
+			"collector_number": "20",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/76.png"
+			}
+		},
+		{
+			"name": "Fia, Throat of the City",
+			"rarity": "rare",
+			"mana_cost": "{2}{U}{B}",
+			"type": "Legendary Creature — Cat Rogue",
+			"collector_number": "68",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/77.png"
+			}
+		},
+		{
+			"name": "Sif, Fate's Cheater",
+			"rarity": "rare",
+			"mana_cost": "{2}{B}{B}",
+			"type": "Legendary Creature — Snake Assassin",
+			"collector_number": "34",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/78.png"
+			}
+		},
+		{
+			"name": "Arcane Innovator",
+			"rarity": "rare",
+			"mana_cost": "{3}{U}",
+			"type": "Creature — Cat Wizard",
+			"collector_number": "14",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/79.png"
+			}
+		},
+		{
+			"name": "Pan, the First Hero",
+			"rarity": "rare",
+			"mana_cost": "{R}{G}{W}",
+			"type": "Legendary Creature — Rat Noble Hero",
+			"collector_number": "77",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/80.png"
+			}
+		},
+		{
+			"name": "Micah, Scavenging Wayfarer",
+			"rarity": "rare",
+			"mana_cost": "{2}{B}{G}",
+			"type": "Legendary Creature — Bird Scout",
+			"collector_number": "72",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/81.png"
+			}
+		},
+		{
+			"name": "Ama, Generous Cultivator",
+			"rarity": "rare",
+			"mana_cost": "{2}{W}",
+			"type": "Legendary Creature — Ox Peasant",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/82.png"
+			}
+		},
+		{
+			"name": "Polar Explorer",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Bear Scout",
+			"collector_number": "22",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/83.png"
+			}
+		},
+		{
+			"name": "Piren, Arcane Virtuoso",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}{U}",
+			"type": "Legendary Creature — Owl Wizard",
+			"collector_number": "21",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/84.png"
+			}
+		},
+		{
+			"name": "Ives, Boneyard Trawler",
+			"rarity": "rare",
+			"mana_cost": "{2}{B}",
+			"type": "Legendary Creature — Cat Rogue",
+			"collector_number": "31",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/85.png"
+			}
+		},
+		{
+			"name": "Venom Spit",
+			"rarity": "rare",
+			"mana_cost": "{B}",
+			"type": "Sorcery",
+			"collector_number": "39",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/86.png"
+			}
+		},
+		{
+			"name": "Kiri of a Thousand Battles",
+			"rarity": "rare",
+			"mana_cost": "{3}{R}{R}",
+			"type": "Legendary Creature — Snake",
+			"collector_number": "48",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/87.png"
+			}
+		},
+		{
+			"name": "Hungry Scrapgourger",
+			"rarity": "rare",
+			"mana_cost": "{G}{G}",
+			"type": "Creature — Lizard",
+			"collector_number": "62",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/88.png"
+			}
+		},
+		{
+			"name": "Undying Champion",
+			"rarity": "rare",
+			"mana_cost": "{U}{B}",
+			"type": "Creature — Minotaur Warrior",
+			"collector_number": "85",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/89.png"
+			}
+		},
+		{
+			"name": "Starry Crag",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land — Mountain Plains",
+			"collector_number": "98",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/90.png"
+			}
+		},
+		{
+			"name": "Outwood Refinery",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land — Forest Plains",
+			"collector_number": "95",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/91.png"
+			}
+		},
+		{
+			"name": "Fresh Horizons",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land — Plains Island",
+			"collector_number": "92",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/92.png"
+			}
+		},
+		{
+			"name": "Skybound Grove",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land — Mountain Forest",
+			"collector_number": "97",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/93.png"
+			}
+		},
+		{
+			"name": "Treacherous City",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land — Island Swamp",
+			"collector_number": "99",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/94.png"
+			}
+		},
+		{
+			"name": "Isolated Path",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land — Forest Island",
+			"collector_number": "94",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/95.png"
+			}
+		},
+		{
+			"name": "Icy Monolith",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land — Plains Swamp",
+			"collector_number": "93",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/96.png"
+			}
+		},
+		{
+			"name": "Volatile Highland",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land — Swamp Mountain",
+			"collector_number": "100",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/97.png"
+			}
+		},
+		{
+			"name": "Shrine Island",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land — Island Mountain",
+			"collector_number": "96",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/98.png"
+			}
+		},
+		{
+			"name": "Wayward Valley",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land — Swamp Forest",
+			"collector_number": "101",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/99.png"
+			}
+		},
+		{
+			"name": "Air Strike",
+			"rarity": "rare",
+			"mana_cost": "{W}",
+			"type": "Instant",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://secretsantas2026.github.io/sets/LOV-files/img/100.png"
+			}
+		}
+	]
+
+[rare(1)]
+	2 Petitie Paladin
+	2 Tusk Shield
+	2 Outwood Detainer
+	2 Cragside Wanderer
+	2 Swift Stormcaller
+	2 Rihner, Flawless Tactician
+	2 Deft Demonstration
+	2 Kurain, Inspired Master
+	2 Consult the Bones
+	2 Zepa, Township Leader
+	2 Tactical Analysis
+	2 Endless Journey
+	2 Cait, Travelling Tinkerer
+	2 Miu, Master of Water
+	2 Bravar, the Philosopher
+	2 Momo, Scheming Tactican
+	2 Soaring Seascout
+	2 River Dragon
+	2 Slinking Detective
+	2 Disturbed Spellknife
+	2 Two, Blood Sculptor
+	2 Skraz, Hired Cutthroat
+	2 Brutal Cut
+	2 Judah, Usurper King
+	2 Miskar, Dark Colt
+	2 Spirited Séance
+	2 Corpse Delver
+	2 Backstreets Slink
+	2 Tower Twister
+	2 Alef, Wild Guide
+	2 Delaney, Girl on Fire
+	2 Artful Acrobatics
+	2 Percival Stormcaller
+	2 Fury of Souls
+	2 Ignited Arrow
+	2 Explosion Expert
+	2 Show of Skill
+	2 Bloodied Tracker
+	2 Kerval, Fated Fire
+	2 Outwood Oracle
+	2 Cooperative Crooks
+	2 Grimwater Gator
+	2 Stis, Master of Earth
+	2 Cloudpiercer Hydra
+	2 Grimwater Dissenter
+	2 Wild Ferocity
+	2 Forest Guide
+	2 Gemstone Excavator
+	2 Allied Orchadist
+	2 Resolute Wayfarer
+	2 Dance for the Future
+	2 Budding Trailblazer
+	2 The Misfit Party
+	2 Pagen, Unstable Alchemist
+	2 Vara, Dockside Duelist
+	2 Shia, Your Trusted Advisor
+	2 Uth the Undefeated
+	2 Selert, Bane of Varia
+	2 Walcot, Your Right Hand
+	2 Piper, Clairvoyant Songstress
+	2 Groca, Waterwinder
+	2 Sura, Earthshaper
+	2 Rinara, Exotic Dealer
+	2 Myrrh, Varia's Blade
+	2 The Serpent Empress
+	2 One, Rampant Packleader
+	2 Nal, Silent Blade
+	2 Svea, the Uniter
+	2 Victor, at the Crossroads
+	2 Three, Aspiring Packleader
+	2 The Desert Storm
+	2 The Indignant Vulture Gang
+	2 Prismatic Archeologist
+	2 Terri, Eye of the Storm
+	2 Wisened Elder
+	2 Legends Aspect
+	2 Mysterious Breakthrough
+	2 Fia, Throat of the City
+	2 Sif, Fate's Cheater
+	2 Arcane Innovator
+	2 Pan, the First Hero
+	2 Micah, Scavenging Wayfarer
+	2 Ama, Generous Cultivator
+	2 Polar Explorer
+	2 Piren, Arcane Virtuoso
+	2 Ives, Boneyard Trawler
+	2 Venom Spit
+	2 Kiri of a Thousand Battles
+	2 Hungry Scrapgourger
+	2 Undying Champion
+	2 Starry Crag
+	2 Outwood Refinery
+	2 Fresh Horizons
+	2 Skybound Grove
+	2 Treacherous City
+	2 Isolated Path
+	2 Icy Monolith
+	2 Volatile Highland
+	2 Shrine Island
+	2 Wayward Valley
+	2 Air Strike
+[uncommon(3)]
+[common(6)]
+[common | masterpiece(1)]
+[foil(1)]
+	2 Petitie Paladin
+	2 Tusk Shield
+	2 Outwood Detainer
+	2 Cragside Wanderer
+	2 Swift Stormcaller
+	2 Rihner, Flawless Tactician
+	2 Deft Demonstration
+	2 Kurain, Inspired Master
+	2 Consult the Bones
+	2 Zepa, Township Leader
+	2 Tactical Analysis
+	2 Endless Journey
+	2 Cait, Travelling Tinkerer
+	2 Miu, Master of Water
+	2 Bravar, the Philosopher
+	2 Momo, Scheming Tactican
+	2 Soaring Seascout
+	2 River Dragon
+	2 Slinking Detective
+	2 Disturbed Spellknife
+	2 Two, Blood Sculptor
+	2 Skraz, Hired Cutthroat
+	2 Brutal Cut
+	2 Judah, Usurper King
+	2 Miskar, Dark Colt
+	2 Spirited Séance
+	2 Corpse Delver
+	2 Backstreets Slink
+	2 Tower Twister
+	2 Alef, Wild Guide
+	2 Delaney, Girl on Fire
+	2 Artful Acrobatics
+	2 Percival Stormcaller
+	2 Fury of Souls
+	2 Ignited Arrow
+	2 Explosion Expert
+	2 Show of Skill
+	2 Bloodied Tracker
+	2 Kerval, Fated Fire
+	2 Outwood Oracle
+	2 Cooperative Crooks
+	2 Grimwater Gator
+	2 Stis, Master of Earth
+	2 Cloudpiercer Hydra
+	2 Grimwater Dissenter
+	2 Wild Ferocity
+	2 Forest Guide
+	2 Gemstone Excavator
+	2 Allied Orchadist
+	2 Resolute Wayfarer
+	2 Dance for the Future
+	2 Budding Trailblazer
+	2 The Misfit Party
+	2 Pagen, Unstable Alchemist
+	2 Vara, Dockside Duelist
+	2 Shia, Your Trusted Advisor
+	2 Uth the Undefeated
+	2 Selert, Bane of Varia
+	2 Walcot, Your Right Hand
+	2 Piper, Clairvoyant Songstress
+	2 Groca, Waterwinder
+	2 Sura, Earthshaper
+	2 Rinara, Exotic Dealer
+	2 Myrrh, Varia's Blade
+	2 The Serpent Empress
+	2 One, Rampant Packleader
+	2 Nal, Silent Blade
+	2 Svea, the Uniter
+	2 Victor, at the Crossroads
+	2 Three, Aspiring Packleader
+	2 The Desert Storm
+	2 The Indignant Vulture Gang
+	2 Prismatic Archeologist
+	2 Terri, Eye of the Storm
+	2 Wisened Elder
+	2 Legends Aspect
+	2 Mysterious Breakthrough
+	2 Fia, Throat of the City
+	2 Sif, Fate's Cheater
+	2 Arcane Innovator
+	2 Pan, the First Hero
+	2 Micah, Scavenging Wayfarer
+	2 Ama, Generous Cultivator
+	2 Polar Explorer
+	2 Piren, Arcane Virtuoso
+	2 Ives, Boneyard Trawler
+	2 Venom Spit
+	2 Kiri of a Thousand Battles
+	2 Hungry Scrapgourger
+	2 Undying Champion
+	2 Starry Crag
+	2 Outwood Refinery
+	2 Fresh Horizons
+	2 Skybound Grove
+	2 Treacherous City
+	2 Isolated Path
+	2 Icy Monolith
+	2 Volatile Highland
+	2 Shrine Island
+	2 Wayward Valley
+	2 Air Strike
+[wildcard(1)]
+	7 Petitie Paladin
+	7 Tusk Shield
+	7 Outwood Detainer
+	7 Cragside Wanderer
+	7 Swift Stormcaller
+	7 Rihner, Flawless Tactician
+	7 Deft Demonstration
+	7 Kurain, Inspired Master
+	7 Consult the Bones
+	7 Zepa, Township Leader
+	7 Tactical Analysis
+	7 Endless Journey
+	7 Cait, Travelling Tinkerer
+	7 Miu, Master of Water
+	7 Bravar, the Philosopher
+	7 Momo, Scheming Tactican
+	7 Soaring Seascout
+	7 River Dragon
+	7 Slinking Detective
+	7 Disturbed Spellknife
+	7 Two, Blood Sculptor
+	7 Skraz, Hired Cutthroat
+	7 Brutal Cut
+	7 Judah, Usurper King
+	7 Miskar, Dark Colt
+	7 Spirited Séance
+	7 Corpse Delver
+	7 Backstreets Slink
+	7 Tower Twister
+	7 Alef, Wild Guide
+	7 Delaney, Girl on Fire
+	7 Artful Acrobatics
+	7 Percival Stormcaller
+	7 Fury of Souls
+	7 Ignited Arrow
+	7 Explosion Expert
+	7 Show of Skill
+	7 Bloodied Tracker
+	7 Kerval, Fated Fire
+	7 Outwood Oracle
+	7 Cooperative Crooks
+	7 Grimwater Gator
+	7 Stis, Master of Earth
+	7 Cloudpiercer Hydra
+	7 Grimwater Dissenter
+	7 Wild Ferocity
+	7 Forest Guide
+	7 Gemstone Excavator
+	7 Allied Orchadist
+	7 Resolute Wayfarer
+	7 Dance for the Future
+	7 Budding Trailblazer
+	7 The Misfit Party
+	7 Pagen, Unstable Alchemist
+	7 Vara, Dockside Duelist
+	7 Shia, Your Trusted Advisor
+	7 Uth the Undefeated
+	7 Selert, Bane of Varia
+	7 Walcot, Your Right Hand
+	7 Piper, Clairvoyant Songstress
+	7 Groca, Waterwinder
+	7 Sura, Earthshaper
+	7 Rinara, Exotic Dealer
+	7 Myrrh, Varia's Blade
+	7 The Serpent Empress
+	7 One, Rampant Packleader
+	7 Nal, Silent Blade
+	7 Svea, the Uniter
+	7 Victor, at the Crossroads
+	7 Three, Aspiring Packleader
+	7 The Desert Storm
+	7 The Indignant Vulture Gang
+	7 Prismatic Archeologist
+	7 Terri, Eye of the Storm
+	7 Wisened Elder
+	7 Legends Aspect
+	7 Mysterious Breakthrough
+	7 Fia, Throat of the City
+	7 Sif, Fate's Cheater
+	7 Arcane Innovator
+	7 Pan, the First Hero
+	7 Micah, Scavenging Wayfarer
+	7 Ama, Generous Cultivator
+	7 Polar Explorer
+	7 Piren, Arcane Virtuoso
+	7 Ives, Boneyard Trawler
+	7 Venom Spit
+	7 Kiri of a Thousand Battles
+	7 Hungry Scrapgourger
+	7 Undying Champion
+	7 Starry Crag
+	7 Outwood Refinery
+	7 Fresh Horizons
+	7 Skybound Grove
+	7 Treacherous City
+	7 Isolated Path
+	7 Icy Monolith
+	7 Volatile Highland
+	7 Shrine Island
+	7 Wayward Valley
+	7 Air Strike

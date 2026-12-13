@@ -1959,7 +1959,7 @@
             "number": 92,
             "color_identity": "WU",
             "cost": "",
-            "rules_text": "[i]({T}: Add {W} or {U}.)[/i]\nThis land enters tapped unless another player controls a Forest or an Island.",
+            "rules_text": "[i]({T}: Add {W} or {U}.)[/i]\nThis land enters tapped unless another player controls a Plains or an Island.",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",

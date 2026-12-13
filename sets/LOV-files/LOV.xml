@@ -5,7 +5,7 @@
 			<name>LOV</name>
 			<longname>Secret Santa 26: Legends of Varia</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-12-12</releasedate>
+			<releasedate>2026-12-13</releasedate>
 		</set>
 	</sets>
 	<cards>
@@ -1641,7 +1641,7 @@ This land enters tapped unless another player controls a Forest or a Plains.</te
 		<card>
 			<name>Fresh Horizons</name>
 			<text>({T}: Add {W} or {U}.)
-This land enters tapped unless another player controls a Forest or an Island.</text>
+This land enters tapped unless another player controls a Plains or an Island.</text>
 			<set rarity="rare" picurl="https://secretsantas2026.github.io/sets/LOV-files/img/92.png" num="92">LOV</set>
 			<prop>
 				<layout>normal</layout>

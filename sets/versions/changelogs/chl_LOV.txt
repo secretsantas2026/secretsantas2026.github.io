@@ -1,4 +1,15 @@
-﻿VERSION 1 CHANGELOG
+﻿VERSION 2 CHANGELOG
+====================
+
+
+
+Fresh Horizons
+rules_text: [i]({T}: Add {W} or {U}.)[/i]
+This land enters tapped unless another player controls a Forest or an Island. => [i]({T}: Add {W} or {U}.)[/i]
+This land enters tapped unless another player controls a Plains or an Island.
+
+
+VERSION 1 CHANGELOG
 ====================
 
 First version published.

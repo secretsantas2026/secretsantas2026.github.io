@@ -1724,7 +1724,7 @@
             "cost": "{G}{W}",
             "rules_text": "Whenever you create one or more creature tokens, put a +1/+1 counter on target creature you control.",
             "flavor_text": "[i][/i]",
-            "pt": "",
+            "pt": "2/2",
             "special_text": "",
             "shape": "normal",
             "set": "LOV",

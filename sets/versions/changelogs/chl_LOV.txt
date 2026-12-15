@@ -1,4 +1,13 @@
-﻿VERSION 2 CHANGELOG
+﻿VERSION 3 CHANGELOG
+====================
+
+
+
+Wisened Elder
+pt:  => 2/2
+
+
+VERSION 2 CHANGELOG
 ====================
 
 

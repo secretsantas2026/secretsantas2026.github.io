@@ -5,7 +5,7 @@
 			<name>LOV</name>
 			<longname>Secret Santa 26: Legends of Varia</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-12-13</releasedate>
+			<releasedate>2026-12-16</releasedate>
 		</set>
 	</sets>
 	<cards>
@@ -1334,6 +1334,7 @@ Terri isn&apos;t legendary if it&apos;s a token.</text>
 				<cmc>2</cmc>
 				<colors>WG</colors>
 				<coloridentity>WG</coloridentity>
+				<pt>2/2</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
